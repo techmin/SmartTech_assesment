@@ -1,0 +1,6 @@
+langchain
+langchain-ollama
+langchain-community
+faiss-cpu
+gradio
+python-dotenv
